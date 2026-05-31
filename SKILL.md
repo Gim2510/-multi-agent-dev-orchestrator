@@ -109,14 +109,23 @@ Passa il documento specifiche all'agent `developer` per lo sviluppo vero e propr
 
 ## Agent disponibili
 
-| Agent | Ruolo | Ordine |
-|-------|-------|--------|
-| `functional-validator` | Verifica informazioni sufficienti | 1 (primo) |
-| `feasibility-analyzer` | Valuta fattibilita' pratica e architetturale | 2 (parallelo) |
-| `critical-reviewer` | Trova problematiche | 2 (parallelo) |
-| `strategy-planner` | Trova strategia migliore | 2 (parallelo) |
-| `stress-tester` | Smonta proposta per trovare falle | 2 (parallelo) |
-| `developer` | Sviluppo effettivo | 3 (finale) |
+Ogni agent ha un file di definizione dettagliato nella directory `agents/`:
+
+| Agent | File | Ruolo | Ordine |
+|-------|------|-------|--------|
+| `functional-validator` | `agents/functional-validator.md` | Verifica informazioni sufficienti | 1 (primo) |
+| `feasibility-analyzer` | `agents/feasibility-analyzer.md` | Valuta fattibilita' pratica e architetturale | 2 (parallelo) |
+| `critical-reviewer` | `agents/critical-reviewer.md` | Trova problematiche | 2 (parallelo) |
+| `strategy-planner` | `agents/strategy-planner.md` | Trova strategia migliore | 2 (parallelo) |
+| `stress-tester` | `agents/stress-tester.md` | Smonta proposta per trovare falle | 2 (parallelo) |
+| `developer` | `agents/developer.md` | Sviluppo effettivo | 3 (finale) |
+
+**IMPORTANTE**: Prima di avviare un agent, leggi il suo file di definizione in `agents/[agent-name].md` per comprendere:
+- Responsabilita' specifiche
+- Input richiesti
+- Output atteso
+- Best practices
+- Criteri di decisione
 
 ## Note importanti
 
